@@ -1,0 +1,125 @@
+--------------------------------------------About Files------------------------------------------------------------------------------------------------
+
+=>package.json --> keeps track of all versions of dependencies library used (we can change the version number)
+                  (can install using npm install)
+=>package.lock.json-->we can't change the version number....YE dependencies ke andar ka bhi version rakhta hai
+                      (nested type keh skte hai)
+=>vite.config --> esme  koi host wagerah pe changes kr skte hai
+=>public --> images ya audio daal skte hai publically   
+=>assets -->  images ya audio daal skte hai privately  
+           Saara CODE SRC (source folder) mein likhna    
+=>node_module--> we don't share this file with any one
+              (eske andar saara code rehta hai)
+
+
+--->>> WE CAN USE VITE SITE -> if install nhi horha toh login karke online chala skte hai , aise project uss id me hi rahega jab jahan man wahan login kar skte hai---
+
+----------------------------------------About Process or Initiation--------------------------------------
+Start index.html file se hota hai
+Saara project eske hi div root me rehta hai
+Phle ye apna project (vite+config) ko print karta hai 
+then
+main.jsx me jaakar root se index.html ke div ke root me laata hai aur print krta hai
+index.html--> <div id="root"></div>
+              <script type="module" src="/src/main.jsx"></script>
+main.jsx-->createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+) 
+---------------------------------------------------------------------------------------------------------------
+
+---------------------------------------------COMPONENTS-------------------------------------------------------------
+
+---> COMPONENTS :- ALWAYS IN CAPITAL LETTER(nhi toh normal function of javascript smjh leta h)
+                 =>html css javascript also be used in component
+                 =>components mey multiple tags use krr rhe h toh we have use fragments(div,framework,<></>)
+                 =>export tbb krte hai jbb uss file ko khi aur use krna hai
+                 =>import tbb krte hai jbb export wala file ka data use krna hai hai
+                 =>for e.g:-export default App;(in App.jsx)
+                            import App from './App.jsx'(in main.jsx)
+                 =>Function mey humesa javascript ka code rhta hai & small letter mey likhte h function ka name to use in component use{sum()} -->sum is function name  
+                 =>App.jsx is also a component
+                 =>wahtever we built in react everything is component            
+                            
+------------------------------------------------------------------------------------------------------------------------
+-------------------------IMPORT AND EXPORT---------------------------------------------------------
+Poore file me Ek component export hota hai
+Jo PRIMARY(main component) --> export default karte hai
+Jaise APP component bana diye toh aur FRUITS AND APPLE niche jo components bana 
+   |_FRUITS AND APPLE components ko APP me daal denge --> APP ko Export kr denge 
+
+=> export function App(){} -->export yeha aise v likh skte h (Jab export ke baad default nhi likh rhe ho)
+
+USERCOMPONENT.JSX------------------------------------------------------
+PRIMARY Wla Ka default line likhte hai -----> DEFAULT Export
+baaki jo component banta hai usme SAATH me hi likh dete hai-->NAMED Export  
+Like:
+      export function (component)(){}
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+import wla primary curly braces me nhi hoga aur saara curly braces me hoga
+like:
+       import login ,  {profile ,  setting} from './usercomponent'
+
+       ===>usercomponent.jsx  mey jitna component use kiye h  App.jsxsbko likhna hai div ke andar
+           --> <login/>
+               <profile/>
+                <setting/>
+                -------------------in usercomponent.jsx----------------------------------------------
+          --->normal variable bana rhe h toh (export const userkey="@#$%%!^")  
+          -------------------------------in app.jsx-------------------------------------------------
+          import login,{profile,setting,username}
+          ---> <h1>{username}<h1>  
+          --> VARIABLE ,CONSTANTS SBKO EXPORT IMPORT KRR SKTE HAI 
+
+--------------------------JSX with Curly Braces--------------------------------------------------------------
+JSX with Curly Braces
+
+User variable with JSX
+
+Condition inside JSX
+
+Use function with JSX
+
+Operations inside JSX
+
+Object and Array with JSX
+
+Html tags property with JSX
+
+Interview Question
+
+
+-------------Functionn call in JS and React Js------------------------------------
+JS me toh normal laga do jaise lgta hai
+
+React Call me onClick ka C Capital letter hoga 
+
+and arrow function ka bhi use karenge taaki alert khud se na aakar jab click kare button pe tab aaye
+< button onClick={() => fruit("apple")}>Apple</button>
+
+React me  Function defination chahiye like callFunc aise likhne ya poora function curly braces ke andar 
+but 
+callFunc() --> Aise mat Likhna --> Applicable in Js only
+
+INTERVIEW QUESTION:
+Automatically button pe click karne se alert kaise aajayega?
+curly braces ka use krne se
+------------------------------------------------------------------------------------------------------------------
+
+-------------------------------------UPGRADE REACT--------------------------------------------------------------
+Pahle Package.json me jaakar 
+react and react dom dono ka yaa toh recent ya phir jis puraane version me project bana hai usme wo version ka number likh do
+node_module---> DELETE KARO
+Then 
+Terminal pe --> npm install --> npm run dev kardo
+
+why we upgrade React?
+May be 19.0 version me koi bug hoga wo 19.1 me thk hogya hoga toh esliye 
+--------------------------------------------------------------------------------------------
+
+----------------------  State in React ------------------------------------------------------------------
+React ke component ke andar values tabhi update/display hoti hai jab wo re render hoti hai
+
+
